@@ -22,7 +22,7 @@ self.addEventListener("activate", (e) => {
     caches.keys().then((keys) => {
       return Promise.all(
         keys.map((key) => {
-          if (key !== CACHE_NAME) {
+          if (/^libtrack-ios-v\d+$/.test(key) && key !== CACHE_NAME) {
             return caches.delete(key);
           }
         })

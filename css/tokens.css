@@ -1,0 +1,42 @@
+:root {
+  color-scheme: dark;
+  --bg:#050810; --surface:#1c202a; --surface2:#2a303b; --fg:#f6f8ff; --muted:#bec5d1;
+  --accent:#82b5ff; --line:rgb(203 223 255 / 19%); --outline:#8398b4;
+  --tint:rgb(17 24 41 / 74%); --solid:#1d222c; --rim:rgb(246 252 255 / 55%); --shadow:rgb(0 4 18 / 38%);
+  --aura-a:#183e91; --aura-b:#123967; --accent-fill:#275dd6; --on-fill:#fff;
+  --radius:24px; --small:16px; --pill:999px;
+  --blur:16px; --overlay-blur:24px; --saturation:165%;
+  --pad:24px; --gap:24px; --section-gap:80px; --width:1160px;
+  --ease:cubic-bezier(.22,1,.36,1); --transition:220ms var(--ease);
+  font:16px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;scroll-behavior:smooth;scroll-padding-top:96px;
+}
+:root[data-theme=light] {
+  color-scheme:light; --bg:#edf1f6; --surface:#f4f7fb; --surface2:#e1e8f3; --fg:#142339; --muted:#42556f;
+  --accent:#1d4f85; --line:rgb(43 70 107 / 20%); --outline:#677f9a; --tint:rgb(246 250 255 / 71%);
+  --solid:#f2f6fb; --rim:#fff; --shadow:rgb(52 76 103 / 18%); --aura-a:#80cbd9; --aura-b:#afa4e0;
+  --accent-fill:#24486f; --on-fill:#fff;
+}
+*,*::before,*::after {box-sizing:border-box}
+body {margin:0;background:var(--bg);color:var(--fg);isolation:isolate}
+a {color:inherit;text-decoration:none}
+button,input,textarea,summary {font:inherit;color:inherit}
+button,summary {cursor:pointer}
+img {display:block;max-width:100%}
+svg {width:20px;height:20px;flex:none}
+h1,h2,h3,p,figure {margin:0}
+h1,h2,h3 {line-height:1.12;letter-spacing:-.045em}
+button {border:0}
+[hidden] {display:none!important}
+:focus-visible {outline:3px solid var(--accent);outline-offset:3px}
+.sr-only,.skip-link:not(:focus) {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip-link:focus {position:fixed;top:0;left:0;padding:8px;background:var(--solid);z-index:99}
+
+@media (max-width:650px) {
+  :root {--pad:16px;--gap:16px;--section-gap:48px;scroll-padding-top:80px}
+}
+:root.motion-off, .motion-off *, .motion-off *::before, .motion-off *::after {
+  animation:none!important;transition:none!important;scroll-behavior:auto!important;
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}

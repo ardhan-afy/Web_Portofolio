@@ -1,4 +1,4 @@
-import { HandLandmarker, FilesetResolver } from "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/vision_bundle.mjs";
+const visionModule = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/vision_bundle.mjs";
 
 // ------------------------------------------------------------------ konfigurasi
 const WASM = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm";
@@ -63,6 +63,7 @@ async function pickModel() {
 }
 
 async function loadModel() {
+  const { HandLandmarker, FilesetResolver } = await import(visionModule);
   const fileset = await FilesetResolver.forVisionTasks(WASM);
   const modelAssetPath = await pickModel();
   const opts = delegate => ({
@@ -439,8 +440,17 @@ addEventListener("keydown", e => {
 // ------------------------------------------------------------------ mulai
 function showLoader(msg, err) { elLoader.hidden = !msg; elLoader.textContent = msg || ""; elLoader.classList.toggle("err", !!err); }
 (async () => {
+  if (!window.isSecureContext || !navigator.mediaDevices?.getUserMedia) {
+    showLoader(window.isSecureContext ? "Browser ini tidak mendukung akses kamera." : "Buka demo melalui HTTPS atau localhost untuk menggunakan kamera.", true);
+    return;
+  }
   try { await startCamera(); }
-  catch (e) { showLoader("Kamera tidak bisa dibuka: " + e.message + ". Izinkan akses kamera lalu muat ulang halaman.", true); return; }
+  catch (e) { const messages = {
+    NotAllowedError: "Izin kamera ditolak. Izinkan kamera di pengaturan situs lalu muat ulang.",
+    NotFoundError: "Kamera tidak ditemukan. Sambungkan kamera lalu muat ulang.",
+    NotReadableError: "Kamera sedang digunakan atau tidak dapat dibaca."
+  };
+  showLoader(messages[e.name] || "Kamera tidak bisa dibuka: " + e.message, true); return; }
   requestAnimationFrame(loop);
   showLoader("Memuat model tangan…");
   try { await loadModel(); showLoader(""); }

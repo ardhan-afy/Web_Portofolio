@@ -1,51 +1,182 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="id">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
 <title>Ardhan — Rekayasa Perangkat Lunak</title>
-<meta content="Portfolio siswa Rekayasa Perangkat Lunak SMK Krian 1" name="description"/>
-<meta content="#111214" name="theme-color"/>
-<link href="editorial.css" rel="stylesheet"/><link href="motion.css" rel="stylesheet"/><link href="about-card.css" rel="stylesheet"/><script>try{document.documentElement.dataset.theme=localStorage.getItem("ardhan-theme")||"dark"}catch(e){}</script></head>
+<meta content="Portfolio siswa Rekayasa Perangkat Lunak SMK Krian 1" name="description">
+<meta content="#080C14" name="theme-color">
+<script>try{document.documentElement.classList.toggle('motion-off',localStorage.getItem('ardhan-motion')==='off');document.documentElement.dataset.theme=localStorage.getItem("ardhan-theme")||"dark"}catch(e){}</script>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/layout.css">
+</head>
 <body>
-<a class="skip-link" href="#tentang">Lewati ke konten</a>
-<!-- ================= NAVBAR ================= -->
+<div class="ambient" aria-hidden="true"></div>
+<a class="skip-link" href="#home">Lewati ke konten</a>
 <header class="navbar" id="navbar">
 <div class="nav-inner">
-<a class="nav-logo" href="#home"><span aria-hidden="true" class="brand-mark">A</span><span>ARDHAN</span></a>
-<nav aria-label="Navigasi utama" class="nav-tabs" id="navTabs"><a class="tab" data-tab="project" href="#project">Work</a><a class="tab" data-tab="skill" href="#skill">What I Can Do</a><a class="tab" data-tab="tentang" href="#tentang">About</a><a class="tab" data-tab="pengalaman" href="#pengalaman">Experience</a><a class="tab" data-tab="sertifikat" href="#sertifikat">Certificates</a></nav><div class="nav-actions"><button aria-label="Aktifkan tema terang" class="theme-toggle" id="themeToggle" title="Ganti tema" type="button"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"></path></svg></button><a class="hire-link" href="#kontak">Hire me <span aria-hidden="true">↗</span></a></div>
-<button aria-controls="navTabs" aria-expanded="false" aria-label="Buka menu" class="burger" id="burgerBtn">
-<span></span><span></span><span></span>
-</button>
+<a class="nav-logo" href="#home"><span>ARDHAN</span></a>
+<nav aria-label="Navigasi utama" class="nav-tabs" id="navTabs"><span aria-hidden="true" class="nav-indicator"></span><a href="#home" class="tab" data-tab="home">Home</a><a href="#journey" class="tab" data-tab="journey">Journey</a><a href="#work" class="tab" data-tab="work">Work</a><a href="#capabilities" class="tab" data-tab="capabilities">Capabilities</a><a href="#contact" class="tab" data-tab="contact">Contact</a></nav>
+<div class="nav-actions"><a aria-label="Music" class="music-shortcut" href="#music" title="Music"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M9 18V5l11-2v13M9 9l11-2"></path><ellipse cx="6" cy="18" rx="3" ry="2"></ellipse><ellipse cx="17" cy="16" rx="3" ry="2"></ellipse></svg></a><button aria-label="Aktifkan tema terang" class="theme-toggle" id="themeToggle" title="Ganti tema" type="button"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"></path></svg></button><a class="hire-link" href="#kontak">Hire me <span aria-hidden="true">↗</span></a></div>
 </div>
 </header>
-<!-- ================= HERO ================= -->
-<section class="hero" id="home"><div class="hero-top"><span class="eyebrow"><i></i> Software development student</span><div class="hero-tools"><a class="hero-index" href="#project">Portfolio / 01</a><button aria-pressed="false" class="motion-toggle" hidden="" id="motionToggle" type="button"><span aria-hidden="true" class="motion-icon"></span><span class="motion-label">Pause motion</span></button></div></div><h1 class="hero-name"><span class="sr-only">Muhammad Rasyid Anfyardhana — </span>ARDHAN</h1><div aria-hidden="true" class="hero-ticker"><div class="hero-ticker-track"><span>ARDHAN   ARDHAN  </span><span>ARDHAN   ARDHAN  </span></div></div><img alt="Foto profil Ardhan" class="hero-portrait" fetchpriority="high" height="1360" src="hero-portrait.png" width="1024"/><div class="hero-bottom"><div><p class="eyebrow">Based in Sidoarjo, Indonesia</p><p class="hero-intro">Web Developer<br/>Always learning</p></div><div class="hero-right"><p>Siswa Rekayasa Perangkat Lunak<br/>SMK Krian 1</p><a class="arrow-link" href="#project">Explore my work <span aria-hidden="true">↘</span></a></div></div></section>
-<main>
-<!-- ================= TENTANG SAYA ================= -->
-<!-- ================= PENDIDIKAN ================= -->
-<!-- ================= SKILL ================= -->
-<!-- ================= PROJECT ================= -->
-<!-- ================= PENGALAMAN ================= -->
-<!-- ================= SERTIFIKAT ================= -->
-<!-- ================= CV ================= -->
-<!-- ================= KONTAK ================= -->
-<section class="section section-alt" id="project">
+<main><section class="hero" id="home"><div class="hero-layout"><div class="hero-copy"><p class="section-label">Personal portfolio / 2026</p>
+<h1>Welcome to<br><span>My Portfolio</span></h1><p class="hero-profession">Ardhan — Web Developer</p>
+<p class="hero-description">Muhammad Rasyid Anfyardhana, siswa Rekayasa Perangkat Lunak SMK Krian 1. Saya belajar dengan membangun aplikasi web dan perangkat lunak yang bermanfaat.</p>
+<p class="hero-location">Based in Sidoarjo, Indonesia · Always learning</p>
+<div class="hero-cta"><a class="btn btn-primary" href="#project">Explore my work <span aria-hidden="true">↗</span></a><a class="btn btn-ghost" href="#kontak">Contact me</a></div>
+<div aria-label="Social links" class="hero-socials"><a aria-label="Email" class="hero-social" href="mailto:anfyardhana2008@gmail.com" title="Email">
+<span aria-hidden="true" class="contact-icon">
+<svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M3 6l9 7 9-7"></path><rect height="16" rx="2" width="18" x="3" y="4"></rect></svg>
+</span>
+</a><a aria-label="GitHub" class="hero-social" href="https://github.com/ardhan-afy" rel="noopener" target="_blank" title="GitHub">
+<span aria-hidden="true" class="contact-icon">
+<svg fill="currentColor" viewbox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"></path></svg>
+</span>
+</a><a aria-label="Instagram" class="hero-social" href="https://www.instagram.com/ardhan.afy/" rel="noopener" target="_blank" title="Instagram">
+<span aria-hidden="true" class="contact-icon">
+<svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>
+</span>
+</a></div>
+<div class="hero-options"><button aria-pressed="false" class="motion-toggle" id="motionToggle" type="button"><span class="motion-label">Pause motion</span></button></div>
+</div>
+<div class="hero-card-slot">
+<div class="lanyard" aria-hidden="true"><span>ARDHAN</span></div><article class="identity" aria-label="Kartu identitas Ardhan">
+<span class="id-topline"><span class="id-brand">ARDHAN<span>PERSONAL IDENTITY</span></span><span class="id-edition">DEV<br>01</span></span>
+<span class="id-artwork">
+<span class="id-vertical"><strong>DEVELOPER</strong><span>SOFTWARE<br>ENGINEERING</span><small>RPL / 01</small></span>
+<img alt="" class="id-portrait" decoding="async" draggable="false" height="1351" src="assets/portrait/ardhan-512.webp" width="1024" srcset="assets/portrait/ardhan-256.webp 256w, assets/portrait/ardhan-512.webp 512w, assets/portrait/ardhan-1024.webp 1024w" sizes="(max-width: 440px) 72vw, 300px">
+<span aria-hidden="true" class="id-art-caption">DESIGN / CODE / BUILD</span>
+</span>
+<span class="id-name-band"><strong>ARDHAN</strong><span>WEB DEVELOPER</span></span>
+<span class="id-microstrip"><span>SMK KRIAN 1</span><span>RPL</span><span>PORTFOLIO / 01</span></span>
+</article>
+<div class="identity-links">
+<details class="identity-qr">
+<summary>CONNECT</summary>
+<div class="qr-content">
+<strong>PORTFOLIO</strong>
+<span>SOFTWARE DEVELOPMENT</span>
+<span>SCAN ME</span>
+<img alt="QR menuju GitHub ardhan-afy" width="144" height="144" loading="lazy" src="assets/qr-github.png">
+<span>GITHUB / ARDHAN-AFY</span>
+<span>FIND ME ON GITHUB</span>
+<span>DESIGN   CODE   BUILD</span>
+</div>
+</details>
+<a class="id-github" href="https://github.com/ardhan-afy" rel="noopener noreferrer" target="_blank">GitHub ↗</a>
+</div>
+</div>
+</div>
+<div class="subsection" id="tentang">
 <div class="section-inner">
-<p class="section-label">01 / Selected work</p>
+<p class="section-label">About me</p>
+<h2 class="section-title">Learning by building</h2>
+<div class="about-grid"><div class="about-intro"><p class="section-label">Hi, I'm</p>
+<h3>Muhammad <br>Rasyid <br>Anfyardhana</h3><p>Web Developer<br>Always learning</p>
+<a class="btn btn-primary" href="#kontak">Let's connect ↗</a></div>
+<div class="portrait-column"><div class="about-portrait-static"><img alt="Foto profil Ardhan" decoding="async" height="1351" loading="lazy" src="assets/portrait/ardhan-512.webp" width="1024" srcset="assets/portrait/ardhan-256.webp 256w, assets/portrait/ardhan-512.webp 512w, assets/portrait/ardhan-1024.webp 1024w" sizes="(max-width: 600px) 72vw, 310px"></div>
+</div>
+<div class="about-text">
+<p>Saya adalah siswa Rekayasa Perangkat Lunak di <strong>SMK Krian 1</strong> yang tertarik pada dunia pengembangan perangkat lunak, khususnya pembuatan aplikasi web. Saya suka belajar hal baru dengan cara langsung praktik membuat project kecil-kecilan</p>
+<p>Selama masa sekolah,saya terbiasa bekerja dengan alur <em>design → coding → testing</em> dalam mengerjakan tugas maupun project kelompok, dan senang berkolaborasi menggunakan GitHub untuk pengerjaan tim</p>
+<div class="about-links"><a class="arrow-link" href="#pendidikan">Pendidikan ↗</a><a class="arrow-link" href="#cv">Curriculum Vitae ↗</a></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="journey"><h2>Journey</h2>
+<div class="journey-rail"><div class="journey-group"><h3>Education</h3><div class="timeline-item" data-place="sekolah" id="pendidikan">
+
+<div class="timeline-content">
+
+<div class="education-logo"><img alt="Logo SMK Krian 1" decoding="async" height="410" loading="lazy" src="assets/education/smk-krian-1.png" width="432"></div>
+<div class="education-details">
+<span class="timeline-date">2023 — Sekarang</span>
+<h4>SMK Krian 1 — Rekayasa Perangkat Lunak</h4>
+<p>Menempuh pendidikan kejuruan dengan fokus pada pengembangan perangkat lunak, meliputi pemrograman web, basis data, dan rekayasa perangkat lunak berbasis proyek</p>
+<a class="arrow-link" href="https://www.google.com/maps/search/?api=1&amp;query=SMK%20Krian%201%20Sidoarjo" rel="noopener" target="_blank">Lihat lokasi ↗</a>
+</div>
+</div>
+</div>
+<div class="timeline-item" data-place="smp">
+
+<div class="timeline-content">
+
+<div class="education-logo"><img alt="Logo SMPN 1 Balongbendo" decoding="async" height="432" loading="lazy" src="assets/education/smpn-1-balongbendo.png" width="294"></div>
+<div class="education-details">
+<span class="timeline-date">2020 — 2023</span>
+<h4>SMPN 1 Balongbendo</h4>
+<p>Lulus dengan nilai yang baik serta aktif mengembangkan minat pribadi di bidang komputer dan teknologi informasi secara mandiri</p>
+<a class="arrow-link" href="https://www.google.com/maps/search/?api=1&amp;query=SMPN%201%20Balongbendo" rel="noopener" target="_blank">Lihat lokasi ↗</a>
+</div>
+</div>
+</div>
+<div class="timeline-item" data-place="mi">
+
+<div class="timeline-content">
+
+<div class="education-logo"><img alt="Logo MI Miftahul Ulum Kraton" decoding="async" height="225" loading="lazy" src="assets/education/mi-miftahul-ulum-kraton.png" width="225"></div>
+<div class="education-details">
+<span class="timeline-date">2014 — 2020</span>
+<h4>MI Miftahul Ulum Kraton</h4>
+<p>Menyelesaikan pendidikan dasar dengan baik sekaligus menjadi masa awal mulai tertarik dan mengenal dunia komputer secara mendasar</p>
+<a class="arrow-link" href="https://www.google.com/maps/search/?api=1&amp;query=MI%20Miftahul%20Ulum%20Kraton" rel="noopener" target="_blank">Lihat lokasi ↗</a>
+</div>
+</div>
+</div>
+</div><div class="journey-group"><h3>Experience &amp; Activities</h3><div class="timeline-item" id="pengalaman">
+
+<div class="timeline-content">
+
+<span class="timeline-date">Januari 2026 — Mei 2026</span>
+<h4>Praktik Kerja Lapangan (PKL) — PT KARYA USAHA BARU</h4>
+<p>Bertanggung jawab dalam digitalisasi berkas dan pengelolaan database karyawan,</p>
+<p>memastikan akurasi data serta kerapian pengarsipan dokumen administrasi perusahaan</p>
+</div>
+</div>
+<div class="timeline-item">
+
+<div class="timeline-content">
+
+<span class="timeline-date">2023 — 2024</span>
+<h4>Anggota Ekstrakurikuler Akustik</h4>
+<p>Aktif berpartisipasi dalam latihan rutin dan penampilan sekolah, mengasah kemampuan kerja sama tim, komunikasi, serta kreativitas di luar bidang akademik</p>
+</div>
+</div>
+</div></div>
+<div class="about-facts">
+<div class="fact">
+<span class="fact-num">4</span>
+<span class="fact-label">Project dibuat</span>
+</div>
+<div class="fact">
+<span class="fact-num">1</span>
+<span class="fact-label">Kali magang industri</span>
+</div>
+<div class="fact">
+<span class="fact-num">XII</span>
+<span class="fact-label">RPL — SMK Krian 1</span>
+</div>
+</div>
+</section>
+<section class="section section-alt" id="work">
+<div class="section-inner" id="project">
+<p class="section-label">Selected work</p>
 <h2 class="section-title">Work Gallery</h2>
 <p class="section-sub">Beberapa project yang sudah saya kerjakan selama sekolah dan belajar mandiri, dari aplikasi web (PWA) sampai aplikasi Android. Geser atau klik pratinjau untuk melihat layar lainnya</p>
-<!-- ===== PROJECT UNGGULAN: HEALTH PLUS ===== -->
-<div aria-label="Pilih project" class="work-picker"><button aria-pressed="true" data-work="health-plus" type="button">Health Plus</button><button aria-pressed="false" data-work="work-2" type="button">LibTrack</button><button aria-pressed="false" data-work="work-3" type="button">Notes App</button><button aria-pressed="false" data-work="work-4" type="button">Puzzle Cam — Hand Gesture</button></div><article class="hp-feature" id="health-plus">
+<a href="#credentials" class="arrow-link credentials-jump">Credentials</a><div aria-label="Pilih project" class="work-picker"><button aria-controls="health-plus" aria-pressed="true" data-work="health-plus" type="button"><span class="project-preview"><img alt="" decoding="async" height="1056" loading="lazy" src="projects/health-plus/beranda.jpg" width="520"></span><span class="project-picker-title">Health Plus</span><span class="project-picker-meta">View project ↗</span></button><button aria-controls="work-2" aria-pressed="false" data-work="work-2" type="button"><span class="project-preview"><img alt="" decoding="async" height="1013" loading="lazy" src="projects/libtrack/s1.jpg" width="520"></span><span class="project-picker-title">LibTrack</span><span class="project-picker-meta">View project ↗</span></button><button aria-controls="work-3" aria-pressed="false" data-work="work-3" type="button"><span class="project-preview"><img alt="" decoding="async" height="1067" loading="lazy" src="projects/notes/s1.jpg" width="520"></span><span class="project-picker-title">Notes App</span><span class="project-picker-meta">View project ↗</span></button><button aria-controls="work-4" aria-pressed="false" data-work="work-4" type="button"><span class="project-preview"><img alt="" decoding="async" loading="lazy" src="projects/hand-gesture/ilustrasi-1.svg"></span><span class="project-picker-title">Puzzle Cam — Hand Gesture</span><span class="project-picker-meta">View project ↗</span></button></div>
+<article class="hp-feature" id="health-plus">
 <div class="hp-stage">
 <div aria-label="Pratinjau layar aplikasi Health Plus" class="hp-viewport" role="group">
 <div class="hp-track">
-<button aria-label="Beranda — ringkasan harian" class="hp-phone" data-title="Beranda — ringkasan harian" type="button"><span class="hp-body"><img alt="Layar Beranda Health Plus" draggable="false" loading="lazy" src="projects/health-plus/beranda.jpg"/></span></button>
-<button aria-label="Aktivitas — kalkulator BMI" class="hp-phone" data-title="Aktivitas — kalkulator BMI" type="button"><span class="hp-body"><img alt="Layar kalkulator BMI Health Plus" draggable="false" loading="lazy" src="projects/health-plus/bmi.jpg"/></span></button>
-<button aria-label="Rekam — rute lari dengan GPS" class="hp-phone" data-title="Rekam — rute lari dengan GPS" type="button"><span class="hp-body"><img alt="Layar rekam rute GPS Health Plus" draggable="false" loading="lazy" src="projects/health-plus/rekam.jpg"/></span></button>
-<button aria-label="Nutrisi — air minum &amp; kalori" class="hp-phone" data-title="Nutrisi — air minum &amp; kalori" type="button"><span class="hp-body"><img alt="Layar nutrisi Health Plus" draggable="false" loading="lazy" src="projects/health-plus/nutrisi.jpg"/></span></button>
-<button aria-label="Profil — target harian" class="hp-phone" data-title="Profil — target harian" type="button"><span class="hp-body"><img alt="Layar profil Health Plus" draggable="false" loading="lazy" src="projects/health-plus/profil.jpg"/></span></button>
+<button aria-label="Beranda — ringkasan harian" class="hp-phone" data-title="Beranda — ringkasan harian" type="button"><span class="hp-body"><img alt="Layar Beranda Health Plus" decoding="async" draggable="false" height="1056" loading="lazy" src="projects/health-plus/beranda.jpg" width="520"></span></button>
+<button aria-label="Aktivitas — kalkulator BMI" class="hp-phone" data-title="Aktivitas — kalkulator BMI" type="button"><span class="hp-body"><img alt="Layar kalkulator BMI Health Plus" decoding="async" draggable="false" height="1053" loading="lazy" src="projects/health-plus/bmi.jpg" width="520"></span></button>
+<button aria-label="Rekam — rute lari dengan GPS" class="hp-phone" data-title="Rekam — rute lari dengan GPS" type="button"><span class="hp-body"><img alt="Layar rekam rute GPS Health Plus" decoding="async" draggable="false" height="1123" loading="lazy" src="projects/health-plus/rekam.jpg" width="520"></span></button>
+<button aria-label="Nutrisi — air minum &amp; kalori" class="hp-phone" data-title="Nutrisi — air minum &amp; kalori" type="button"><span class="hp-body"><img alt="Layar nutrisi Health Plus" decoding="async" draggable="false" height="1050" loading="lazy" src="projects/health-plus/nutrisi.jpg" width="520"></span></button>
+<button aria-label="Profil — target harian" class="hp-phone" data-title="Profil — target harian" type="button"><span class="hp-body"><img alt="Layar profil Health Plus" decoding="async" draggable="false" height="1047" loading="lazy" src="projects/health-plus/profil.jpg" width="520"></span></button>
 </div>
 </div>
 <div aria-live="polite" class="hp-caption"></div>
@@ -54,7 +185,8 @@
 <div class="hp-dots"></div>
 <button aria-label="Layar berikutnya" class="hp-arrow hp-next" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M9 6l6 6-6 6"></path></svg></button>
 </div>
-</div><div class="hp-info">
+</div>
+<div class="hp-info">
 <span class="hp-badge">Aplikasi Android · Terbaru</span>
 <h3>Health Plus</h3>
 <p>Aplikasi kesehatan harian untuk memantau langkah, merekam rute olahraga, menghitung BMI, serta mencatat air minum dan kalori makanan. Dikembangkan dengan React Native (Expo)</p>
@@ -75,10 +207,10 @@
 <div class="hp-stage">
 <div aria-label="Pratinjau layar aplikasi LibTrack" class="hp-viewport" role="group">
 <div class="hp-track">
-<button aria-label="Beranda — ringkasan aset" class="hp-phone" data-title="Beranda — ringkasan aset" type="button"><span class="hp-body"><img alt="Beranda LibTrack" draggable="false" loading="lazy" src="projects/libtrack/s1.jpg"/></span></button>
-<button aria-label="Inventaris — daftar barang" class="hp-phone" data-title="Inventaris — daftar barang" type="button"><span class="hp-body"><img alt="Daftar inventaris LibTrack" draggable="false" loading="lazy" src="projects/libtrack/s2.jpg"/></span></button>
-<button aria-label="Peminjaman barang" class="hp-phone" data-title="Peminjaman barang" type="button"><span class="hp-body"><img alt="Layar peminjaman LibTrack" draggable="false" loading="lazy" src="projects/libtrack/s3.jpg"/></span></button>
-<button aria-label="Mode gelap" class="hp-phone" data-title="Mode gelap" type="button"><span class="hp-body"><img alt="LibTrack mode gelap" draggable="false" loading="lazy" src="projects/libtrack/s4.jpg"/></span></button>
+<button aria-label="Beranda — ringkasan aset" class="hp-phone" data-title="Beranda — ringkasan aset" type="button"><span class="hp-body"><img alt="Beranda LibTrack" decoding="async" draggable="false" height="1013" loading="lazy" src="projects/libtrack/s1.jpg" width="520"></span></button>
+<button aria-label="Inventaris — daftar barang" class="hp-phone" data-title="Inventaris — daftar barang" type="button"><span class="hp-body"><img alt="Daftar inventaris LibTrack" decoding="async" draggable="false" height="1013" loading="lazy" src="projects/libtrack/s2.jpg" width="520"></span></button>
+<button aria-label="Peminjaman barang" class="hp-phone" data-title="Peminjaman barang" type="button"><span class="hp-body"><img alt="Layar peminjaman LibTrack" decoding="async" draggable="false" height="1013" loading="lazy" src="projects/libtrack/s3.jpg" width="520"></span></button>
+<button aria-label="Mode gelap" class="hp-phone" data-title="Mode gelap" type="button"><span class="hp-body"><img alt="LibTrack mode gelap" decoding="async" draggable="false" height="1013" loading="lazy" src="projects/libtrack/s4.jpg" width="520"></span></button>
 </div>
 </div>
 <div aria-live="polite" class="hp-caption"></div>
@@ -87,7 +219,8 @@
 <div class="hp-dots"></div>
 <button aria-label="Layar berikutnya" class="hp-arrow hp-next" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M9 6l6 6-6 6"></path></svg></button>
 </div>
-</div><div class="hp-info">
+</div>
+<div class="hp-info">
 <span class="hp-badge">Aplikasi Web · PWA</span>
 <h3>LibTrack</h3>
 <p>Sistem inventaris perpustakaan untuk mencatat barang, kondisi, dan peminjaman, lengkap dengan cetak laporan dan QR code. Bisa dipasang sebagai aplikasi (PWA)</p>
@@ -108,9 +241,9 @@
 <div class="hp-stage">
 <div aria-label="Pratinjau layar Notes App" class="hp-viewport" role="group">
 <div class="hp-track">
-<button aria-label="Daftar catatan" class="hp-phone" data-title="Daftar catatan" type="button"><span class="hp-body"><img alt="Daftar catatan Notes App" draggable="false" loading="lazy" src="projects/notes/s1.jpg"/></span></button>
-<button aria-label="Pencarian catatan" class="hp-phone" data-title="Pencarian catatan" type="button"><span class="hp-body"><img alt="Pencarian di Notes App" draggable="false" loading="lazy" src="projects/notes/s2.jpg"/></span></button>
-<button aria-label="Mode gelap" class="hp-phone" data-title="Mode gelap" type="button"><span class="hp-body"><img alt="Notes App mode gelap" draggable="false" loading="lazy" src="projects/notes/s3.jpg"/></span></button>
+<button aria-label="Daftar catatan" class="hp-phone" data-title="Daftar catatan" type="button"><span class="hp-body"><img alt="Daftar catatan Notes App" decoding="async" draggable="false" height="1067" loading="lazy" src="projects/notes/s1.jpg" width="520"></span></button>
+<button aria-label="Pencarian catatan" class="hp-phone" data-title="Pencarian catatan" type="button"><span class="hp-body"><img alt="Pencarian di Notes App" decoding="async" draggable="false" height="1067" loading="lazy" src="projects/notes/s2.jpg" width="520"></span></button>
+<button aria-label="Mode gelap" class="hp-phone" data-title="Mode gelap" type="button"><span class="hp-body"><img alt="Notes App mode gelap" decoding="async" draggable="false" height="1067" loading="lazy" src="projects/notes/s3.jpg" width="520"></span></button>
 </div>
 </div>
 <div aria-live="polite" class="hp-caption"></div>
@@ -119,7 +252,8 @@
 <div class="hp-dots"></div>
 <button aria-label="Layar berikutnya" class="hp-arrow hp-next" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M9 6l6 6-6 6"></path></svg></button>
 </div>
-</div><div class="hp-info">
+</div>
+<div class="hp-info">
 <span class="hp-badge">Aplikasi Web · PWA</span>
 <h3>Notes App</h3>
 <p>Aplikasi catatan bergaya iOS dengan pencarian, mode gelap, dan penyimpanan otomatis di perangkat. Bisa dipasang sebagai aplikasi (PWA)</p>
@@ -140,8 +274,8 @@
 <div class="hp-stage">
 <div aria-label="Ilustrasi cara kerja Puzzle Cam" class="hp-viewport" role="group">
 <div class="hp-track">
-<button aria-label="Bingkai dari dua tangan (ilustrasi)" class="hp-phone" data-title="Bingkai dari dua tangan (ilustrasi)" type="button"><span class="hp-body"><img alt="Ilustrasi pengambilan foto dengan dua tangan" draggable="false" loading="lazy" src="projects/hand-gesture/ilustrasi-1.svg"/></span></button>
-<button aria-label="Puzzle digeser dengan cubitan (ilustrasi)" class="hp-phone" data-title="Puzzle digeser dengan cubitan (ilustrasi)" type="button"><span class="hp-body"><img alt="Ilustrasi puzzle yang ditukar dengan gerakan tangan" draggable="false" loading="lazy" src="projects/hand-gesture/ilustrasi-2.svg"/></span></button>
+<button aria-label="Bingkai dari dua tangan (ilustrasi)" class="hp-phone" data-title="Bingkai dari dua tangan (ilustrasi)" type="button"><span class="hp-body"><img alt="Ilustrasi pengambilan foto dengan dua tangan" decoding="async" draggable="false" loading="lazy" src="projects/hand-gesture/ilustrasi-1.svg"></span></button>
+<button aria-label="Puzzle digeser dengan cubitan (ilustrasi)" class="hp-phone" data-title="Puzzle digeser dengan cubitan (ilustrasi)" type="button"><span class="hp-body"><img alt="Ilustrasi puzzle yang ditukar dengan gerakan tangan" decoding="async" draggable="false" loading="lazy" src="projects/hand-gesture/ilustrasi-2.svg"></span></button>
 </div>
 </div>
 <div aria-live="polite" class="hp-caption"></div>
@@ -150,7 +284,8 @@
 <div class="hp-dots"></div>
 <button aria-label="Layar berikutnya" class="hp-arrow hp-next" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M9 6l6 6-6 6"></path></svg></button>
 </div>
-</div><div class="hp-info">
+</div>
+<div class="hp-info">
 <span class="hp-badge">Computer Vision · Web</span>
 <h3>Puzzle Cam — Hand Gesture</h3>
 <p>Kamera mendeteksi dua tangan. Cubit untuk mengambil foto, lalu foto dipecah jadi puzzle yang bisa ditukar dengan gerakan tangan</p>
@@ -167,182 +302,36 @@
 </div>
 </div>
 </article>
-</div>
-</section><section class="section" id="skill"><div class="section-inner capability-layout">
-<div class="capability-intro"><p class="section-label">02 / My capabilities</p><h2 class="section-title">What I Can Do</h2><p class="section-sub">Kemampuan teknis yang saya pelajari dan terapkan di sekolah maupun project pribadi, mulai dari pengembangan web, basis data, hingga aplikasi mobile</p><ul class="technology-grid" aria-label="Teknologi dan perangkat yang digunakan"><li class="stack-tile" title="HTML"><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="stack-icon" xmlns="http://www.w3.org/2000/svg"><path fill="#E44D26" d="M3 2h18l-1.6 18L12 22 4.6 20z"/><path fill="#F16529" d="M12 3.4h7.5l-1.4 15.5-6.1 1.7z"/><path fill="#fff" d="M7 6h10l-.2 2.2H9.4l.2 2.3h7l-.6 6.4-4 1.1-4-1.1-.3-3h2.2l.1 1.3 2 .5 2-.5.2-2.5H7.6z"/></svg></span><span class="stack-name">HTML</span></li>
-<li class="stack-tile" title="CSS"><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="stack-icon" xmlns="http://www.w3.org/2000/svg"><path fill="#1572B6" d="M3 2h18l-1.6 18L12 22 4.6 20z"/><path fill="#33A9DC" d="M12 3.4h7.5l-1.4 15.5-6.1 1.7z"/><path fill="#fff" d="M7 6h10l-.2 2.3-4.8 2h4.6l-.6 6.5-4 1.1-4-1.1-.3-3h2.2l.1 1.4 2 .5 2-.5.3-2.7H7.5l.2-2.2 4.8-2H7.2z"/></svg></span><span class="stack-name">CSS</span></li>
-<li class="stack-tile" title="JavaScript"><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="stack-icon" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="1" fill="#F7DF1E"/><path fill="#262626" d="M12 10h2v7c0 3-2 3.5-4 3.5-1.5 0-2.5-.7-3-1.8l1.7-1c.3.6.6 1 1.3 1 .8 0 1-.4 1-1.6V10zm8.5 2-1.5 1c-.3-.6-.8-.9-1.4-.9-.6 0-1 .3-1 .8 0 .6.5.9 1.7 1.4 1.6.7 2.7 1.4 2.7 3.1 0 1.8-1.4 3-3.4 3-1.8 0-3.1-.8-3.8-2.1l1.7-1c.5.8 1.1 1.2 2.1 1.2.8 0 1.3-.4 1.3-.9 0-.7-.6-1-1.8-1.5-1.5-.7-2.5-1.4-2.5-3 0-1.7 1.3-2.8 3-2.8 1.4 0 2.3.5 2.9 1.7z"/></svg></span><span class="stack-name">JavaScript</span></li>
-<li class="stack-tile" title="PHP"><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="stack-icon" xmlns="http://www.w3.org/2000/svg"><ellipse cx="12" cy="12" rx="11" ry="7" fill="#8993BE"/><text x="12" y="14.7" font-size="8.6" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-style="italic" fill="#22243a">php</text></svg></span><span class="stack-name">PHP</span></li>
-<li class="stack-tile" title="MySQL"><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="stack-icon" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#1689B0" stroke-width="1.6" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></g><path d="m15 9 5 2-3 2" fill="none" stroke="#F29D38" stroke-width="1.5"/></svg></span><span class="stack-name">MySQL</span></li>
-<li class="stack-tile" title="React Native"><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="stack-icon" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#61DAFB" stroke-width="1.15"><ellipse cx="12" cy="12" rx="10.3" ry="4.1"/><ellipse cx="12" cy="12" rx="10.3" ry="4.1" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10.3" ry="4.1" transform="rotate(120 12 12)"/></g><circle cx="12" cy="12" r="2" fill="#61DAFB"/></svg></span><span class="stack-name">React Native</span></li>
-<li class="stack-tile" title="Expo"><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="stack-icon" xmlns="http://www.w3.org/2000/svg"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m3 19 8.1-14a1 1 0 0 1 1.8 0L21 19m-14.5 0 5.5-8 5.5 8"/></svg></span><span class="stack-name">Expo</span></li>
-<li class="stack-tile" title="GitLab"><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="stack-icon" xmlns="http://www.w3.org/2000/svg"><path fill="#E24329" d="m12 22 4.4-13.5H7.6z"/><path fill="#FC6D26" d="M12 22 2 14l3-12 2.6 6.5zM12 22l10-8-3-12-2.6 6.5z"/><path fill="#FCA326" d="m2 14 10 8L4 10zm20 0-10 8 8-12z"/></svg></span><span class="stack-name">GitLab</span></li>
-<li class="stack-tile" title="GitHub"><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="stack-icon" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.84.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></span><span class="stack-name">GitHub</span></li>
-<li class="stack-tile" title="Figma"><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="stack-icon" xmlns="http://www.w3.org/2000/svg"><path fill="#F24E1E" d="M8 2h4v7H8a3.5 3.5 0 1 1 0-7z"/><path fill="#FF7262" d="M12 2h4a3.5 3.5 0 1 1 0 7h-4z"/><path fill="#A259FF" d="M8 9h4v7H8a3.5 3.5 0 1 1 0-7z"/><circle cx="15.5" cy="12.5" r="3.5" fill="#1ABCFE"/><path fill="#0ACF83" d="M8 16h4v3.5A3.5 3.5 0 1 1 8 16z"/></svg></span><span class="stack-name">Figma</span></li>
-<li class="stack-tile" title="VS Code"><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="stack-icon" xmlns="http://www.w3.org/2000/svg"><path fill="#007ACC" d="m16 2 6 3v14l-6 3L7.5 14 4 17l-2-2v-1.5l3.5-3L2 7V5.5L4 4l3.5 3L16 2zm0 5-5.5 4.5L16 16z"/><path fill="#29B6F6" d="M16 2v20l6-3V5z"/></svg></span><span class="stack-name">VS Code</span></li>
-<li class="stack-tile" title="XAMPP"><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="stack-icon" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" fill="#FB7A24"/><path d="M12 9 8 5.5 5 8.5l3.5 3.5L5 15.5l3 3L12 15l4 3.5 3-3-3.5-3.5L19 8.5l-3-3z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></span><span class="stack-name">XAMPP</span></li>
-<li class="stack-tile" title="ERD"><span class="stack-symbol"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" class="stack-icon" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#8BA9E3" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="3" width="8" height="7" rx="1"/><rect x="14" y="14" width="8" height="7" rx="1"/><path d="M6 10v7.5h8M10 6.5h8V14"/></g></svg></span><span class="stack-name">ERD</span></li></ul></div>
-<article class="skill-card capability-card"><header class="cap-head"><span class="cap-number" aria-hidden="true">01</span><h3 class="skill-cat">Web Development &amp; Database</h3></header><div class="cap-symbol"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="8" width="36" height="31" rx="3"/><path d="M6 16h36M11 12h1m4 0h1m4 0h1M19 22l-6 5 6 5m10-10 6 5-6 5m-3-12-4 14"/></svg></div><p class="cap-description">Membangun antarmuka web dan aplikasi berbasis PHP dengan pengelolaan basis data, serta merancang struktur data yang sesuai kebutuhan project</p><ul class="skill-pills cap-tags"><li class="skill-pill">Front-End Development</li><li class="skill-pill">Back-End Development</li><li class="skill-pill">HTML</li><li class="skill-pill">CSS</li><li class="skill-pill">JavaScript</li><li class="skill-pill">PHP</li><li class="skill-pill">MySQL</li><li class="skill-pill">ERD</li></ul></article>
-<article class="skill-card capability-card"><header class="cap-head"><span class="cap-number" aria-hidden="true">02</span><h3 class="skill-cat">Mobile &amp; Development Tools</h3></header><div class="cap-symbol"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="25" height="30" rx="3"/><path d="M5 14h25M11 20h12m-12 6h8m-8 5h5"/><rect x="27" y="19" width="16" height="22" rx="3"/><path d="M32 24h6m-6 12h6"/></svg></div><p class="cap-description">Mengembangkan project mobile dengan React Native dan Expo serta menggunakan perangkat desain dan version control untuk mendukung alur pengembangan</p><ul class="skill-pills cap-tags"><li class="skill-pill">React Native</li><li class="skill-pill">Expo</li><li class="skill-pill">UI Design</li><li class="skill-pill">Figma</li><li class="skill-pill">GitLab</li><li class="skill-pill">GitHub</li><li class="skill-pill">VS Code</li><li class="skill-pill">XAMPP</li></ul></article>
-</div></section><section class="section" id="tentang">
+<div id="credentials" class="subsection"><h2>Credentials</h2>
+<div class="subsection" id="sertifikat">
 <div class="section-inner">
-<p class="section-label">03 / About me</p>
-<h2 class="section-title">Learning by building</h2>
-<div class="about-grid">
-<div class="about-card-column">
-  <div class="id-stage" id="idStage" aria-label="Kartu identitas interaktif Ardhan">
-    <span class="id-anchor" aria-hidden="true"></span>
-    <svg class="id-lanyard" aria-hidden="true" viewBox="0 0 340 474" preserveAspectRatio="none"><defs><linearGradient id="idRibbon" x1="0" x2="1"><stop stop-color="#242629"/><stop offset=".5" stop-color="#4a4c4f"/><stop offset="1" stop-color="#212326"/></linearGradient></defs><path class="id-strap-shadow" d="M170 -4 L170 84"/><path class="id-strap" d="M170 -4 L170 84"/><path class="id-seam" d="M170 -4 L170 84"/><text class="id-strap-print"><textPath href="#idStrapText" startOffset="10">ARDHAN / DEV  •  ARDHAN / DEV</textPath></text><path id="idStrapText" d="M170 -4 L170 84" fill="none" stroke="none"/></svg>
-    <div class="id-rig" id="idRig">
-      <span class="id-swivel" aria-hidden="true"></span><span class="id-ring" aria-hidden="true"></span>
-      <div class="id-flip-wrap" id="idFlipWrap">
-        <button class="id-card" type="button" id="idCard" aria-label="Kartu Ardhan. Klik untuk membalik, atau gunakan panah untuk menggerakkan.">
-          <span class="id-card-depth" aria-hidden="true"></span>
-          <span class="id-face id-front">
-            <span class="id-slot" aria-hidden="true"></span>
-            <span class="id-topline"><span class="id-monogram">A</span><span class="id-brand">ARDHAN<span>PERSONAL IDENTITY</span></span><span class="id-edition">DEV<br/>01</span></span>
-            <span class="id-artwork">
-              <span class="id-seal" aria-hidden="true"><svg viewBox="0 0 160 160" fill="none" stroke="currentColor"><circle cx="80" cy="80" r="76" stroke-width="1.5"/><circle cx="80" cy="80" r="69" stroke-width="3" stroke-dasharray="2 5"/><circle cx="80" cy="80" r="58"/><circle cx="80" cy="80" r="49"/><path d="M80 0v160M0 80h160M23 23l114 114M137 23L23 137" opacity=".5"/><path d="M80 39 109 56 109 104 80 121 51 104 51 56Z" stroke-width="2"/><path d="m73 67-13 13 13 13m14-26 13 13-13 13m-3-32-8 38" stroke-width="3"/></svg></span>
-              <span class="id-ghost-type" aria-hidden="true">ARDHAN<br/><span>ARDHAN</span></span>
-              <span class="id-vertical"><strong>DEVELOPER</strong><span>SOFTWARE<br/>ENGINEERING</span><small>RPL / 01</small></span>
-              <img class="id-portrait" src="about-card-photo.png" alt="" draggable="false"/>
-              <span class="id-art-caption" aria-hidden="true">DESIGN / CODE / BUILD</span>
-            </span>
-            <span class="id-name-band"><strong>ARDHAN</strong><span>WEB DEVELOPER</span></span>
-            <span class="id-microstrip"><span>SMK KRIAN 1</span><span>RPL</span><span>PORTFOLIO / 01</span></span>
-            <span class="id-glint" aria-hidden="true"></span>
-          </span>
-          <span class="id-face id-back">
-            <span class="id-slot" aria-hidden="true"></span>
-            <span class="id-topline"><span class="id-monogram">A</span><span class="id-brand">ARDHAN<span>PERSONAL IDENTITY</span></span><span class="id-edition">DEV<br/>01</span></span>
-            <span class="id-back-art">
-              <span class="id-back-heading">PORTFOLIO<span>SOFTWARE DEVELOPMENT</span></span>
-              <span class="id-qr-panel"><span class="id-scan">SCAN ME</span><span class="id-qr"><img src="about-card-qr.png" alt="QR menuju GitHub ardhan-afy" draggable="false"/></span><span class="id-back-handle">GITHUB / ARDHAN-AFY</span></span>
-            </span>
-            <span class="id-name-band id-connect-band"><strong>CONNECT</strong><span>FIND ME ON GITHUB</span></span>
-            <span class="id-microstrip"><span>DESIGN</span><span>CODE</span><span>BUILD</span></span>
-            <span class="id-glint" aria-hidden="true"></span>
-          </span>
-        </button>
-      </div>
-    </div>
-  </div>
-  <div class="id-controls"><span class="id-hint">Tarik dan lepaskan kartu</span><button type="button" id="idFlip" aria-pressed="false" class="id-flip-button">Balik kartu <span aria-hidden="true">↻</span></button></div>
-  <a class="id-github" href="https://github.com/ardhan-afy" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-</div>
-<div class="about-text">
-<p>Saya adalah siswa Rekayasa Perangkat Lunak di <strong>SMK Krian 1</strong> yang tertarik pada dunia pengembangan perangkat lunak, khususnya pembuatan aplikasi web. Saya suka belajar hal baru dengan cara langsung praktik membuat project kecil-kecilan</p>
-<p>Selama masa sekolah,saya terbiasa bekerja dengan alur <em>design → coding → testing</em> dalam mengerjakan tugas maupun project kelompok, dan senang berkolaborasi menggunakan GitHub untuk pengerjaan tim</p>
-<div class="about-facts">
-<div class="fact">
-<span class="fact-num">4</span>
-<span class="fact-label">Project dibuat</span>
-</div>
-<div class="fact">
-<span class="fact-num">1</span>
-<span class="fact-label">Kali magang industri</span>
-</div>
-<div class="fact">
-<span class="fact-num">XII</span>
-<span class="fact-label">RPL — SMK Krian 1</span>
-</div>
-</div>
-<div class="about-links"><a class="arrow-link" href="#pendidikan">Pendidikan ↗</a><a class="arrow-link" href="#cv">Curriculum Vitae ↗</a></div></div>
-</div>
-</div>
-</section><section class="section section-alt" id="pendidikan">
-<div class="section-inner">
-<p class="section-label">04 / Education</p>
-<h2 class="section-title">Education</h2>
-<div class="timeline">
-<div class="timeline-item" data-place="sekolah">
-<div class="timeline-dot"></div>
-<div class="timeline-content">
-<div class="education-logo"><img src="assets/education/smk-krian-1.png" alt="Logo SMK Krian 1" width="100" height="100" loading="lazy" decoding="async"/></div>
-<div class="education-details">
-<span class="timeline-date">2023 — Sekarang</span>
-<h3>SMK Krian 1 — Rekayasa Perangkat Lunak</h3>
-<p>Menempuh pendidikan kejuruan dengan fokus pada pengembangan perangkat lunak, meliputi pemrograman web, basis data, dan rekayasa perangkat lunak berbasis proyek</p>
-<a class="arrow-link" href="https://www.google.com/maps/search/?api=1&amp;query=SMK%20Krian%201%20Sidoarjo" rel="noopener" target="_blank">Lihat lokasi ↗</a>
-</div></div>
-</div>
-<div class="timeline-item" data-place="smp">
-<div class="timeline-dot"></div>
-<div class="timeline-content">
-<div class="education-logo"><img src="assets/education/smpn-1-balongbendo.png" alt="Logo SMPN 1 Balongbendo" width="100" height="100" loading="lazy" decoding="async"/></div>
-<div class="education-details">
-<span class="timeline-date">2020 — 2023</span>
-<h3>SMPN 1 Balongbendo</h3>
-<p>Lulus dengan nilai yang baik serta aktif mengembangkan minat pribadi di bidang komputer dan teknologi informasi secara mandiri</p>
-<a class="arrow-link" href="https://www.google.com/maps/search/?api=1&amp;query=SMPN%201%20Balongbendo" rel="noopener" target="_blank">Lihat lokasi ↗</a>
-</div></div>
-</div>
-<div class="timeline-item" data-place="mi">
-<div class="timeline-dot"></div>
-<div class="timeline-content">
-<div class="education-logo"><img src="assets/education/mi-miftahul-ulum-kraton.png" alt="Logo MI Miftahul Ulum Kraton" width="100" height="100" loading="lazy" decoding="async"/></div>
-<div class="education-details">
-<span class="timeline-date">2014 — 2020</span>
-<h3>MI Miftahul Ulum Kraton</h3>
-<p>Menyelesaikan pendidikan dasar dengan baik sekaligus menjadi masa awal mulai tertarik dan mengenal dunia komputer secara mendasar</p>
-<a class="arrow-link" href="https://www.google.com/maps/search/?api=1&amp;query=MI%20Miftahul%20Ulum%20Kraton" rel="noopener" target="_blank">Lihat lokasi ↗</a>
-</div></div>
-</div>
-</div>
-</div>
-</section><section class="section" id="pengalaman">
-<div class="section-inner">
-<p class="section-label">05 / Experience</p>
-<h2 class="section-title">Experience &amp; Activities</h2>
-<div class="timeline">
-<div class="timeline-item">
-<div class="timeline-dot"></div>
-<div class="timeline-content">
-<span class="timeline-date">Januari 2026 — Mei 2026</span>
-<h3>Praktik Kerja Lapangan (PKL) — PT KARYA USAHA BARU</h3>
-<p>Bertanggung jawab dalam digitalisasi berkas dan pengelolaan database karyawan,</p>
-<p>memastikan akurasi data serta kerapian pengarsipan dokumen administrasi perusahaan</p>
-</div>
-</div>
-<div class="timeline-item">
-<div class="timeline-dot"></div>
-<div class="timeline-content">
-<span class="timeline-date">2023 — 2024</span>
-<h3>Anggota Ekstrakurikuler Akustik</h3>
-<p>Aktif berpartisipasi dalam latihan rutin dan penampilan sekolah, mengasah kemampuan kerja sama tim, komunikasi, serta kreativitas di luar bidang akademik</p>
-</div>
-</div>
-</div>
-</div>
-</section><section class="section section-alt" id="sertifikat">
-<div class="section-inner">
-<p class="section-label">06 / Certificates</p>
+<p class="section-label">Certificates</p>
 <h2 class="section-title">Certificates &amp; Learning</h2>
 <p class="section-sub">Klik sertifikat untuk memperbesar</p>
 <div class="cert-grid">
 <article aria-label="Perbesar sertifikat Belajar Dasar Manajemen Proyek" class="cert-card" data-caption="Belajar Dasar Manajemen Proyek" data-zoom="sertifikat/dicoding.jpg" role="button" tabindex="0">
-<div class="cert-thumb"><img alt="Sertifikat Belajar Dasar Manajemen Proyek" loading="lazy" src="sertifikat/dicoding.jpg"/></div>
+<div class="cert-thumb"><img alt="Sertifikat Belajar Dasar Manajemen Proyek" decoding="async" height="777" loading="lazy" src="sertifikat/dicoding.jpg" width="1100"></div>
 <h3>Belajar Dasar Manajemen Proyek</h3>
 <p>Dicoding Indonesia · ID MRZMVLJ23ZYQ</p>
 <span class="cert-date">22 September 2026</span>
 <div class="cert-links"><a href="sertifikat/dicoding-manajemen-proyek.pdf" rel="noopener" target="_blank">Buka PDF</a><a href="https://www.dicoding.com/certificates/MRZMVLJ23ZYQ" rel="noopener" target="_blank">Verifikasi</a></div>
 </article>
 <article aria-label="Perbesar sertifikat Praktik Kerja Lapangan (PKL)" class="cert-card" data-caption="Praktik Kerja Lapangan (PKL)" data-zoom="sertifikat/pkl.jpg" role="button" tabindex="0">
-<div class="cert-thumb"><img alt="Sertifikat Praktik Kerja Lapangan (PKL)" loading="lazy" src="sertifikat/pkl.jpg"/></div>
+<div class="cert-thumb"><img alt="Sertifikat Praktik Kerja Lapangan (PKL)" decoding="async" height="796" loading="lazy" src="sertifikat/pkl.jpg" width="1100"></div>
 <h3>Praktik Kerja Lapangan (PKL)</h3>
 <p>PT Karya Usaha Baru · Nilai 89, predikat Sangat Baik</p>
 <span class="cert-date">2 Juni 2026</span>
 <div class="cert-links"><a href="sertifikat/sertifikat-smk-krian-1.pdf" rel="noopener" target="_blank">Buka PDF</a></div>
 </article>
 <article aria-label="Perbesar sertifikat Kursus Bahasa Korea Tingkat 1" class="cert-card" data-caption="Kursus Bahasa Korea Tingkat 1" data-zoom="sertifikat/bahasa-korea.jpg" role="button" tabindex="0">
-<div class="cert-thumb"><img alt="Sertifikat Kursus Bahasa Korea Tingkat 1" loading="lazy" src="sertifikat/bahasa-korea.jpg"/></div>
+<div class="cert-thumb"><img alt="Sertifikat Kursus Bahasa Korea Tingkat 1" decoding="async" height="791" loading="lazy" src="sertifikat/bahasa-korea.jpg" width="1100"></div>
 <h3>Kursus Bahasa Korea Tingkat 1</h3>
 <p>SMK Krian 1 bersama KOICA · predikat Baik</p>
 <span class="cert-date">9 Juni 2025</span>
 <div class="cert-links"><a href="sertifikat/sertifikat-smk-krian-1.pdf" rel="noopener" target="_blank">Buka PDF</a></div>
 </article>
 <article aria-label="Perbesar sertifikat Kunjungan Industri" class="cert-card" data-caption="Kunjungan Industri" data-zoom="sertifikat/kunjungan-industri.jpg" role="button" tabindex="0">
-<div class="cert-thumb"><img alt="Sertifikat Kunjungan Industri" loading="lazy" src="sertifikat/kunjungan-industri.jpg"/></div>
+<div class="cert-thumb"><img alt="Sertifikat Kunjungan Industri" decoding="async" height="799" loading="lazy" src="sertifikat/kunjungan-industri.jpg" width="1100"></div>
 <h3>Kunjungan Industri</h3>
 <p>PT Tirta Fresindo Jaya dan Universitas Dinamika</p>
 <span class="cert-date">16 Januari 2025</span>
@@ -350,13 +339,14 @@
 </article>
 </div>
 </div>
-</section><section class="section" id="cv">
+</div>
+<div class="subsection" id="cv">
 <div class="section-inner">
-<p class="section-label">07 / Résumé</p>
+<p class="section-label">Résumé</p>
 <h2 class="section-title">Curriculum Vitae</h2>
 <div class="cv-grid">
 <div aria-label="Perbesar CV" class="cv-preview" data-caption="CV Muhammad Rasyid Anfyardhana" data-zoom="cv/cv-preview.jpg" role="button" tabindex="0">
-<img alt="Pratinjau CV Muhammad Rasyid Anfyardhana" loading="lazy" src="cv/cv-preview.jpg"/>
+<img alt="Pratinjau CV Muhammad Rasyid Anfyardhana" decoding="async" height="1273" loading="lazy" src="cv/cv-preview.jpg" width="900">
 </div>
 <div class="cv-info">
 <h3>Muhammad Rasyid Anfyardhana</h3>
@@ -374,10 +364,86 @@
 </div>
 </div>
 </div>
-</section><section class="section section-alt" id="kontak">
-<div class="section-inner">
-<p class="section-label">08 / Get in touch</p>
-<div class="contact-grid"><div class="contact-lead"><h2 class="section-title">LET’S WORK TOGETHER</h2><p class="section-sub">Ada peluang magang, kerja sama, atau sekadar ingin ngobrol soal project? Kirim pesan melalui kontak langsung atau siapkan email menggunakan form di bawah</p><a class="btn btn-primary" download="" href="cv/CV-Muhammad-Rasyid-Anfyardhana.pdf">Unduh CV ↗</a></div>
+</div>
+</div>
+</div>
+</section>
+<section id="capabilities"><h2>Capabilities</h2>
+<div class="cap-grid"><div class="subsection" id="skill"><div class="section-inner capability-layout">
+<div class="capability-intro"><p class="section-label">My capabilities</p>
+<h2 class="section-title">What I Can Do</h2>
+<p class="section-sub">Kemampuan teknis yang saya pelajari dan terapkan di sekolah maupun project pribadi, mulai dari pengembangan web, basis data, hingga aplikasi mobile</p>
+<ul aria-label="Teknologi dan perangkat yang digunakan" class="technology-grid"><li class="stack-tile" title="HTML"><span class="stack-symbol"><svg aria-hidden="true" class="stack-icon" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 2h18l-1.6 18L12 22 4.6 20z" fill="#E44D26"></path><path d="M12 3.4h7.5l-1.4 15.5-6.1 1.7z" fill="#F16529"></path><path d="M7 6h10l-.2 2.2H9.4l.2 2.3h7l-.6 6.4-4 1.1-4-1.1-.3-3h2.2l.1 1.3 2 .5 2-.5.2-2.5H7.6z" fill="#fff"></path></svg></span><span class="stack-name">HTML</span></li>
+<li class="stack-tile" title="CSS"><span class="stack-symbol"><svg aria-hidden="true" class="stack-icon" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 2h18l-1.6 18L12 22 4.6 20z" fill="#1572B6"></path><path d="M12 3.4h7.5l-1.4 15.5-6.1 1.7z" fill="#33A9DC"></path><path d="M7 6h10l-.2 2.3-4.8 2h4.6l-.6 6.5-4 1.1-4-1.1-.3-3h2.2l.1 1.4 2 .5 2-.5.3-2.7H7.5l.2-2.2 4.8-2H7.2z" fill="#fff"></path></svg></span><span class="stack-name">CSS</span></li>
+<li class="stack-tile" title="JavaScript"><span class="stack-symbol"><svg aria-hidden="true" class="stack-icon" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect fill="#F7DF1E" height="20" rx="1" width="20" x="2" y="2"></rect><path d="M12 10h2v7c0 3-2 3.5-4 3.5-1.5 0-2.5-.7-3-1.8l1.7-1c.3.6.6 1 1.3 1 .8 0 1-.4 1-1.6V10zm8.5 2-1.5 1c-.3-.6-.8-.9-1.4-.9-.6 0-1 .3-1 .8 0 .6.5.9 1.7 1.4 1.6.7 2.7 1.4 2.7 3.1 0 1.8-1.4 3-3.4 3-1.8 0-3.1-.8-3.8-2.1l1.7-1c.5.8 1.1 1.2 2.1 1.2.8 0 1.3-.4 1.3-.9 0-.7-.6-1-1.8-1.5-1.5-.7-2.5-1.4-2.5-3 0-1.7 1.3-2.8 3-2.8 1.4 0 2.3.5 2.9 1.7z" fill="#262626"></path></svg></span><span class="stack-name">JavaScript</span></li>
+<li class="stack-tile" title="PHP"><span class="stack-symbol"><svg aria-hidden="true" class="stack-icon" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><ellipse cx="12" cy="12" fill="#8993BE" rx="11" ry="7"></ellipse><text fill="#22243a" font-family="Arial,sans-serif" font-size="8.6" font-style="italic" font-weight="bold" text-anchor="middle" x="12" y="14.7">php</text></svg></span><span class="stack-name">PHP</span></li>
+<li class="stack-tile" title="MySQL"><span class="stack-symbol"><svg aria-hidden="true" class="stack-icon" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#1689B0" stroke-linejoin="round" stroke-width="1.6"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"></path></g><path d="m15 9 5 2-3 2" fill="none" stroke="#F29D38" stroke-width="1.5"></path></svg></span><span class="stack-name">MySQL</span></li>
+<li class="stack-tile" title="React Native"><span class="stack-symbol"><svg aria-hidden="true" class="stack-icon" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#61DAFB" stroke-width="1.15"><ellipse cx="12" cy="12" rx="10.3" ry="4.1"></ellipse><ellipse cx="12" cy="12" rx="10.3" ry="4.1" transform="rotate(60 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10.3" ry="4.1" transform="rotate(120 12 12)"></ellipse></g><circle cx="12" cy="12" fill="#61DAFB" r="2"></circle></svg></span><span class="stack-name">React Native</span></li>
+<li class="stack-tile" title="Expo"><span class="stack-symbol"><svg aria-hidden="true" class="stack-icon" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m3 19 8.1-14a1 1 0 0 1 1.8 0L21 19m-14.5 0 5.5-8 5.5 8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path></svg></span><span class="stack-name">Expo</span></li>
+<li class="stack-tile" title="GitLab"><span class="stack-symbol"><svg aria-hidden="true" class="stack-icon" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m12 22 4.4-13.5H7.6z" fill="#E24329"></path><path d="M12 22 2 14l3-12 2.6 6.5zM12 22l10-8-3-12-2.6 6.5z" fill="#FC6D26"></path><path d="m2 14 10 8L4 10zm20 0-10 8 8-12z" fill="#FCA326"></path></svg></span><span class="stack-name">GitLab</span></li>
+<li class="stack-tile" title="GitHub"><span class="stack-symbol"><svg aria-hidden="true" class="stack-icon" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.84.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z" fill="currentColor"></path></svg></span><span class="stack-name">GitHub</span></li>
+<li class="stack-tile" title="Figma"><span class="stack-symbol"><svg aria-hidden="true" class="stack-icon" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 2h4v7H8a3.5 3.5 0 1 1 0-7z" fill="#F24E1E"></path><path d="M12 2h4a3.5 3.5 0 1 1 0 7h-4z" fill="#FF7262"></path><path d="M8 9h4v7H8a3.5 3.5 0 1 1 0-7z" fill="#A259FF"></path><circle cx="15.5" cy="12.5" fill="#1ABCFE" r="3.5"></circle><path d="M8 16h4v3.5A3.5 3.5 0 1 1 8 16z" fill="#0ACF83"></path></svg></span><span class="stack-name">Figma</span></li>
+<li class="stack-tile" title="VS Code"><span class="stack-symbol"><svg aria-hidden="true" class="stack-icon" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m16 2 6 3v14l-6 3L7.5 14 4 17l-2-2v-1.5l3.5-3L2 7V5.5L4 4l3.5 3L16 2zm0 5-5.5 4.5L16 16z" fill="#007ACC"></path><path d="M16 2v20l6-3V5z" fill="#29B6F6"></path></svg></span><span class="stack-name">VS Code</span></li>
+<li class="stack-tile" title="XAMPP"><span class="stack-symbol"><svg aria-hidden="true" class="stack-icon" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect fill="#FB7A24" height="20" rx="5" width="20" x="2" y="2"></rect><path d="M12 9 8 5.5 5 8.5l3.5 3.5L5 15.5l3 3L12 15l4 3.5 3-3-3.5-3.5L19 8.5l-3-3z" fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="1.6"></path></svg></span><span class="stack-name">XAMPP</span></li>
+<li class="stack-tile" title="ERD"><span class="stack-symbol"><svg aria-hidden="true" class="stack-icon" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#8BA9E3" stroke-linejoin="round" stroke-width="1.6"><rect height="7" rx="1" width="8" x="2" y="3"></rect><rect height="7" rx="1" width="8" x="14" y="14"></rect><path d="M6 10v7.5h8M10 6.5h8V14"></path></g></svg></span><span class="stack-name">ERD</span></li></ul></div>
+<article class="skill-card capability-card"><header class="cap-head"><h3 class="skill-cat">Web Development &amp; Database</h3></header>
+
+<p class="cap-description">Membangun antarmuka web dan aplikasi berbasis PHP dengan pengelolaan basis data, serta merancang struktur data yang sesuai kebutuhan project</p>
+</article>
+<article class="skill-card capability-card"><header class="cap-head"><h3 class="skill-cat">Mobile &amp; Development Tools</h3></header>
+
+<p class="cap-description">Mengembangkan project mobile dengan React Native dan Expo serta menggunakan perangkat desain dan version control untuk mendukung alur pengembangan</p>
+</article>
+</div>
+</div>
+<div class="music-widget" id="music"><div class="section-inner music-layout"><div class="music-copy"><p class="section-label">Top Favorite Songs</p>
+<h2 class="section-title">A little music.<br><span>A lot of ideas.</span></h2>
+<p class="section-sub">Music that accompanies my coding sessions, creative process, and late-night projects.</p>
+<a class="btn btn-ghost spotify-link" href="https://open.spotify.com/track/4dTmQfqA75KrfynUF1TUX9" target="_blank" rel="noopener noreferrer">Buka di Spotify ↗</a></div>
+<div class="music-panel glass"><div class="record-shelf">
+  <div class="record-feature" hidden><img alt="" width="112" height="112" src="assets/music/bye-altare.jpg"><div><small>SPOTIFY</small><strong>bye</strong><span>Altare</span></div><button type="button" class="feature-play" aria-label="Putar bye"></button></div><div class="record-player"></div><span class="record-status" role="status">3 lagu</span><h3>Favorite Songs</h3>
+  <ul class="record-list">
+    <li>
+      <a class="record-row" href="https://open.spotify.com/track/4dTmQfqA75KrfynUF1TUX9" target="_blank" rel="noopener noreferrer" aria-label="Putar bye oleh Altare" data-tint="115 112 188">
+        <img class="record-cover" src="assets/music/bye-altare.jpg" alt="" width="64" height="64" loading="lazy" decoding="async">
+        <span class="record-info">
+          <strong>bye</strong>
+          <span>Altare</span>
+        </span>
+      </a>
+    </li>
+    <li>
+      <a class="record-row" href="https://open.spotify.com/track/0sf12qNH5qcw8qpgymFOqD" target="_blank" rel="noopener noreferrer" aria-label="Putar Blinding Lights oleh The Weeknd" data-tint="176 54 67">
+        <img class="record-cover" src="assets/music/blinding-lights-the-weeknd.jpg" alt="" width="64" height="64" loading="lazy" decoding="async">
+        <span class="record-info">
+          <strong>Blinding Lights</strong>
+          <span>The Weeknd</span>
+        </span>
+      </a>
+    </li>
+    <li>
+      <a class="record-row" href="https://open.spotify.com/track/0JIMT9gzLIIz0esKLyjbKf" target="_blank" rel="noopener noreferrer" aria-label="Putar Telephones oleh Vacations" data-tint="64 134 123">
+        <img class="record-cover" src="assets/music/telephones-vacations.jpg" alt="" width="64" height="64" loading="lazy" decoding="async">
+        <span class="record-info">
+          <strong>Telephones</strong>
+          <span>Vacations</span>
+        </span>
+      </a>
+    </li>
+  </ul>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section section-alt" id="contact">
+<div class="section-inner" id="kontak">
+<p class="section-label">Get in touch</p>
+<div class="contact-grid"><div class="contact-lead"><h2 class="section-title">LET’S WORK TOGETHER</h2>
+<p class="section-sub">Ada peluang magang, kerja sama, atau sekadar ingin ngobrol soal project? Kirim pesan melalui kontak langsung atau siapkan email menggunakan form di bawah</p>
+<a class="btn btn-primary" download="" href="cv/CV-Muhammad-Rasyid-Anfyardhana.pdf">Unduh CV ↗</a></div>
 <div class="contact-info">
 <a class="contact-link" href="mailto:anfyardhana2008@gmail.com">
 <span aria-hidden="true" class="contact-icon">
@@ -418,12 +484,12 @@
 <details class="contact-details"><summary>Kirim pesan ↗</summary><form class="contact-form" id="contactForm" novalidate="">
 <div class="form-group">
 <label for="name">Nama</label>
-<input aria-describedby="nameError" id="name" name="name" placeholder="Nama lengkap kamu" required="" type="text"/>
+<input aria-describedby="nameError" id="name" name="name" placeholder="Nama lengkap kamu" required="" type="text">
 <span class="form-error" id="nameError"></span>
 </div>
 <div class="form-group">
 <label for="email">Email</label>
-<input aria-describedby="emailError" id="email" name="email" placeholder="email@contoh.com" required="" type="email"/>
+<input aria-describedby="emailError" id="email" name="email" placeholder="email@contoh.com" required="" type="email">
 <span class="form-error" id="emailError"></span>
 </div>
 <div class="form-group">
@@ -436,16 +502,19 @@
 </form></details></div>
 </div>
 </div>
-</section></main>
+</section>
+</main>
 <footer class="footer">
 <p>© <span id="year"></span> Ardhan — Built with HTML, CSS &amp; JavaScript</p>
 <a class="arrow-link" href="#home">Back to top ↑</a></footer>
-<script src="docs.js"></script>
 <div aria-label="Pratinjau dokumen" aria-modal="true" class="lightbox" hidden="" id="lightbox" role="dialog">
 <button aria-label="Tutup" class="lb-close" id="lbClose" type="button">
 <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewbox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></svg>
 </button>
-<figure><img alt="" id="lbImg"/><figcaption id="lbCap"></figcaption></figure>
+<figure><img alt="" id="lbImg"><figcaption id="lbCap"></figcaption></figure>
 </div>
-<script src="editorial.js"></script><script src="motion.js"></script><script src="about-card.js"></script></body>
+<script src="js/editorial.js" defer></script>
+
+<script src="js/favorite-songs.js" defer></script>
+</body>
 </html>
