@@ -1,8 +1,9 @@
-const CACHE_NAME = "notes-ios-v6"; 
+const CACHE_NAME = "notes-ios-v7"; 
 const FILES_TO_CACHE = [
     "./",
     "./index.html",
     "./style.css",
+    "../../assets/lucide.min.js",
     "./app.js",
     "./manifest.json",
     "./icon.jpg"

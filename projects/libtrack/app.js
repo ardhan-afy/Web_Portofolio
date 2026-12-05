@@ -92,7 +92,10 @@ function checkPin() {
 function openQrModal(kodeBarang, namaBarang) {
     const qrImage = document.getElementById("qrImage");
     const qrCodeText = document.getElementById("qrCodeText");
-    qrImage.src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(kodeBarang)}`;
+    const qr = qrcode(0, "M");
+    qr.addData(String(kodeBarang));
+    qr.make();
+    qrImage.src = qr.createDataURL(7, 28);
     qrCodeText.innerText = `${namaBarang} (${kodeBarang})`;
     document.getElementById("qrModalOverlay").classList.add("active");
 }

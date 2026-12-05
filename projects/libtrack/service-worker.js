@@ -1,9 +1,11 @@
-const CACHE_NAME = "libtrack-ios-v5";
+const CACHE_NAME = "libtrack-ios-v6";
 const ASSETS_TO_CACHE = [
   "./",
   "./index.html",
   "./style.css",
+    "../../assets/lucide.min.js",
   "./app.js",
+    "./qrcode.js",
   "./manifest.json",
   "./icons/icon-192.png"
 ];

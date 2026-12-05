@@ -1,7 +1,7 @@
-const visionModule = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/vision_bundle.mjs";
+const visionModule = "./vision_bundle.mjs";
 
 // ------------------------------------------------------------------ konfigurasi
-const WASM = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm";
+const WASM = "./wasm";
 const MODEL_LOCAL = "hand_landmarker.task";   // taruh di folder yang sama dengan index.html
 const MODEL_REMOTE = "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/latest/hand_landmarker.task";
 const PINCH_ON = 0.42, PINCH_OFF = 0.58;       // rasio jarak jempol-telunjuk / ukuran tangan
