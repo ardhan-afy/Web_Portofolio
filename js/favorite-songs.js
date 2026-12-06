@@ -2,7 +2,7 @@
   const panel = document.querySelector(".music-panel");
   const shelf = panel.querySelector(".record-shelf");
   const feature = shelf.querySelector(".record-feature");
-  const control = feature.querySelector("button");
+  const control = feature.querySelector(".feature-play");
   const source = document.querySelector(".spotify-link");
   feature.hidden = false;
   control.addEventListener("click", () => selectTrack(selected));
@@ -16,6 +16,16 @@
     id: new URL(link.href).pathname.split("/").pop(),
   }));
   const buttons = [];
+  for (const [selector, step] of [
+    [".previous-song", -1],
+    [".next-song", 1],
+  ]) {
+    feature.querySelector(selector).onclick = () => {
+      selectTrack((selected + step + songs.length) % songs.length);
+      const row = buttons[selected].button;
+      list.scrollTop += row.getBoundingClientRect().top - list.getBoundingClientRect().top;
+    };
+  }
   const playIcon =
     '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.86l11.6-7.2a1 1 0 0 0 0-1.72L8.5 3.94A1 1 0 0 0 7 4.8Z"/></svg>';
   const pauseIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>';
@@ -34,7 +44,9 @@
     source.textContent = "Buka " + song.title + " di Spotify";
     source.href = `https://open.spotify.com/track/${song.id}`;
 
-    feature.querySelector("img").src = buttons[selected].button.querySelector("img").src;
+    feature.querySelectorAll(".mosaic img").forEach((img, i) => {
+      img.src = buttons[(selected + i) % songs.length].button.querySelector("img").src;
+    });
     feature.querySelector("strong").textContent = song.title;
     feature.querySelector("span").textContent = song.artist;
     control.innerHTML = playing ? pauseIcon : playIcon;

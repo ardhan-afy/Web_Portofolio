@@ -1,7 +1,6 @@
 // All tracks share one timeline. Manual pause retains the playhead.
 (() => {
   const stage = $("#motionGraphic"),
-    replay = $("#replayMotion"),
     tracks = [],
     duration = 8600;
   const [idea, code] = all(".word"),
@@ -143,22 +142,18 @@
     );
   }
   function tick(t) {
-    elapsed = Math.min(duration, elapsed + (previous ? t - previous : 0));
+    elapsed = (elapsed + (previous ? t - previous : 0)) % (duration + 1300);
     previous = t;
     paint();
-    if (elapsed < duration) frame = requestAnimationFrame(tick);
+    frame = requestAnimationFrame(tick);
   }
   function sync() {
     cancelAnimationFrame(frame);
     previous = 0;
-    replay.disabled = !motion();
+
     paint();
-    if (visible && !document.hidden && motion() && elapsed < duration) frame = requestAnimationFrame(tick);
+    if (visible && !document.hidden && motion()) frame = requestAnimationFrame(tick);
   }
-  replay.onclick = () => {
-    elapsed = 0;
-    sync();
-  };
   new IntersectionObserver(
     ([e]) => {
       visible = e.isIntersecting;

@@ -41,7 +41,7 @@ Website statis Muhammad Rasyid Anfyardhana, Web Developer dan siswa Rekayasa Per
 | Navigasi | Kaca hanya pada navigasi dan kontrol. Indikator aktif bergerak saat berpindah bagian. Tema dan pilihan gerak disimpan di perangkat. |
 | About dan Journey | Potret transparan di antara identitas dan cerita belajar. Riwayat pendidikan, PKL serta kegiatan disusun berdasarkan periode dengan logo dan lokasi asli. |
 | Music | Sampul, daftar delapan lagu, pilihan aktif, dan kontrol Spotify. |
-| Motion | IDEA, CODE dan CREATE berlangsung 8,6 detik. Potongan penyimpanan Notes App berubah menjadi tangkapan layar aplikasi. Replay tidak mengunci scroll. |
+| Motion | IDEA, CODE dan CREATE berlangsung 8,6 detik. Potongan penyimpanan Notes App berubah menjadi tangkapan layar aplikasi. Animasi berulang otomatis selama terlihat dan mengikuti pengaturan jeda. |
 | Portfolio | Empat proyek, 14 gambar termasuk dua ilustrasi asli Puzzle Cam, empat sertifikat, dan PDF CV. Galeri detail dipisahkan dari pemilih proyek. |
 | Skills | Elips memakai jarak lintasan yang merata, skala dan kecerahan berdasarkan kedalaman. Nama tetap tegak saat ikon berputar. |
 | Contact | Informasi langsung dan form berlabel. Pesan status membedakan draf email dari pengiriman. |
@@ -52,3 +52,7 @@ Website statis Muhammad Rasyid Anfyardhana, Web Developer dan siswa Rekayasa Per
 - `css/tokens.css` mengatur Manrope lokal, warna, ukuran responsif dan preferensi gerak. `layout.css` mengatur susunan bagian. `liquid-glass.css` khusus navigasi. `astro.css` mengatur kartu, animasi dan orbit. `components.css` mengatur portfolio, dialog dan galeri.
 - `js/editorial.js` mengelola tema, navigasi dan formulir. `interaction.js` menangani pointer, fisika serta orbit. `astro.js` menangani carousel, history, dialog dan dokumen. `motion.js` mengatur timeline. `favorite-songs.js` menangani Spotify.
 - `projects/` berisi demo asli. Dependensi Lucide, pembuat QR dan MediaPipe Tasks Vision 0.10.14 beserta WebAssembly tersedia lokal. Pembuat QR LibTrack memproses kode barang di browser. Lisensi disertakan bersama aset. Logo teknologi berasal dari source awal dan Simple Icons. Manrope disertakan dengan lisensi OFL.
+
+## Pembuka dan partikel
+
+js/intro.js dan css/intro.css mengatur animasi awal, titik cahaya dan meteor. Progres mengikuti tiga tahap (font, kartu, dokumen), bukan ukuran transfer. Klik, gulir atau tekan Escape untuk melewati pembuka. Pause Motion dan reduced motion menonaktifkan efek. Skor Lighthouse pada laporan lama belum diukur ulang setelah perubahan ini.

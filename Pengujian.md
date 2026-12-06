@@ -11,7 +11,7 @@ Pengujian memakai Chromium 158 headless, Playwright dan server HTTP lokal. Lebar
 | Orbit | PASS | Drag dan swipe mengubah posisi ikon, gerakan berlanjut sesudah lepas. Semua 13 teknologi terjangkau lewat keyboard. Kotak ikon yang terlihat tidak bertumpuk pada sampel posisi keyboard di delapan ukuran. |
 | Carousel dan detail | PASS | Drag desktop dari Health Plus ke LibTrack, swipe ke Notes App. Empat detail, 14 gambar, tombol kembali, Back, Forward dan Escape diuji. |
 | Sertifikat dan CV | PASS | Empat dokumen dapat dibuka. Zoom, navigasi, Escape dan unduhan dicoding.jpg serta PDF CV berhasil. |
-| Motion graphic | PASS | Urutan berakhir di CREATE dan Replay mengulang dari awal. Saat jeda, waktu tetap 817 ms. Setelah dilanjutkan mencapai 1050 ms, lalu berhenti saat di luar layar. Reduced motion menampilkan komposisi akhir. |
+| Motion graphic | PASS | Versi terbaru mengulang otomatis setelah CREATE. Saat jeda, waktu tetap 817 ms. Setelah dilanjutkan mencapai 1050 ms, lalu berhenti saat di luar layar. Reduced motion menampilkan komposisi akhir. |
 | Spotify | Uji offline | Delapan pilihan lagu memperbarui judul dan tautan Spotify saat koneksi layanan diblokir. |
 | Demo | PASS lokal | LibTrack, Notes dan Puzzle Cam merespons HTTP 200. QR dihasilkan secara lokal. Kamera simulasi memuat MediaPipe, WebAssembly dan model tangan, lalu memulai pembuatan puzzle dengan Space. |
 | Form | PASS untuk validasi | Input kosong menampilkan peringatan. Form valid menyiapkan draf melalui mailto. Tidak ada pengiriman otomatis. |

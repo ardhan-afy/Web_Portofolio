@@ -22,7 +22,7 @@
   position: relative;
   display: block;
   width: 100%;
-  aspect-ratio: 0.706;
+  aspect-ratio: 2/3;
   background: #f5f4ee;
   color: #0d1017;
   padding: 0;
@@ -52,21 +52,13 @@
 }
 .clip,
 .clip:after,
-.clip:before,
-.slot {
+.clip:before {
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
   display: block;
 }
-.slot {
-  top: 5cqw;
-  z-index: 1;
-  width: 22%;
-  height: 3.6cqw;
-  border-radius: 2cqw;
-  background: #121520;
-}
+
 .clip {
   z-index: 1;
   top: -27px;
@@ -86,61 +78,14 @@
     inset 0 0 0 1px #49505d;
   border-radius: 8px;
   width: 11px;
-  height: calc(6cqw + 2px);
+  height: 11px;
 }
 
 .badge-face {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
+  width: 100%;
+  height: auto;
   border-radius: inherit;
-  background: #faf5e6;
-}
-.waves {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-.badge-title {
-  position: absolute;
-  top: 13cqw;
-  left: 0;
-  width: 100%;
-  font-weight: 800;
-  color: #182955;
-  font-size: 6cqw;
-  letter-spacing: -0.045em;
-}
-.badge-title b {
-  color: #2363b7;
-}
-.badge-face img {
-  position: absolute;
-  top: 28cqw;
-  width: 83%;
-  left: 8.5%;
-}
-.badge-bottom {
-  position: absolute;
-  inset: auto 0 0;
-  text-align: left;
-  padding: 4cqw 7cqw;
-  color: white;
-  background: linear-gradient(110deg, #142858, #2358a5);
-  line-height: 1.1;
-}
-.badge-bottom strong {
-  font-size: 6.8cqw;
-  display: block;
-  letter-spacing: -0.035em;
-}
-.badge-bottom span {
-  display: block;
-  font-size: 4.8cqw;
-  border-top: 1px solid #ffffff70;
-  margin-top: 2.5cqw;
-  padding-top: 2cqw;
+  pointer-events: none;
 }
 #motionGraphic {
   position: relative;
@@ -221,13 +166,7 @@
 .screens img:last-child {
   transform: translateX(165%);
 }
-#replayMotion {
-  position: absolute;
-  bottom: 18px;
-  right: 5%;
-  padding: 10px;
-  font-size: 14px;
-}
+
 #skill {
   text-align: center;
 }
@@ -309,9 +248,7 @@
   .strap {
     mask-image: linear-gradient(transparent, #000 12%);
   }
-  .hint {
-    bottom: 4%;
-  }
+
   .capability-layout {
     width: 94%;
     grid-template-columns: 100%;
@@ -350,8 +287,5 @@
   }
   .scene {
     height: clamp(380px, 87vw, 490px);
-  }
-  #replayMotion {
-    bottom: 4px;
   }
 }
