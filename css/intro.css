@@ -12,3 +12,10 @@ body { isolation:isolate }
 .track i {display:block;height:100%;background:var(--blue);transform-origin:left;transform:scaleX(0)}
 #intro small {color:var(--muted);font-size:14px}
 @media(prefers-reduced-motion:reduce){#intro,#sky{display:none}}
+.intro-welcome {
+  position:absolute;
+  font-size:clamp(23px,4vw,64px);
+  font-weight:700;
+  letter-spacing:-.055em;
+}
+#lanyardStage {clip-path:inset(0 -12% -10% -12%)}

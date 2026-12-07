@@ -167,12 +167,14 @@ function drag(node, start, move, finish) {
   };
   new ResizeObserver(measure).observe(stage);
   measure();
-  if (motion()) {
-    x = limit * 0.36;
-    rotation = -6;
-    paint();
+  // Transfer the entry speed to the same spring used for pointer releases.
+  document.addEventListener("lanyardDrop", () => {
+    if (!motion() || held) return;
+    vy = Math.min(790, h * 1.05);
+    vx = -Math.min(540, limit * 5);
+    spin = 126;
     wake();
-  }
+  }, {once:true});
 })();
 (() => {
   const orbit = $("#skillOrbit"),

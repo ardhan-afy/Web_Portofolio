@@ -4,10 +4,58 @@
   const sky = document.getElementById("sky");
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   const enabled = () => !reduced.matches && !root.classList.contains("motion-off");
-  let finished = false;
+  let finished = false, opening = false;
+  const animations = [];
+  const ease = "cubic-bezier(.22,1,.36,1)";
+  function play(node, frames, duration, delay = 0, easing = ease) {
+    const animation = node.animate(frames, {duration, delay, easing, fill:"both"});
+    animations.push(animation);
+    return animation;
+  }
+  function reveal() {
+    const brand = document.querySelector(".nav-inner .brand");
+    if (!brand || !enabled() || scrollY > 8) return dismiss();
+    opening = true;
+    const rect = brand.getBoundingClientRect();
+    const logo = brand.cloneNode(true);
+    logo.removeAttribute("href");
+    logo.removeAttribute("aria-label");
+    logo.setAttribute("aria-hidden","true");
+    Object.assign(logo.style,{position:"fixed",left:rect.left+"px",top:rect.top+"px",
+      width:rect.width+"px",height:rect.height+"px",zIndex:201,pointerEvents:"none"});
+    document.body.append(logo);
+    const welcome = document.createElement("div");
+    welcome.className = "intro-welcome";
+    welcome.innerHTML = "Welcome to <em>my portfolio</em>";
+    intro.append(welcome);
+    const scale = Math.min(2.8,innerWidth*.68/rect.width);
+    const center = "translate("+(innerWidth/2-rect.left-rect.width/2)+"px,"+
+      (innerHeight/2-rect.top-rect.height/2)+"px) scale("+scale+")";
+    play(intro.firstElementChild,[{opacity:1},{opacity:0,transform:"translateY(-20px)"}],250,140);
+    play(welcome,[{opacity:0,clipPath:"inset(0 0 100% 0)"},{opacity:1,clipPath:"inset(0)",offset:.32},
+      {opacity:1,offset:.75},{opacity:0,transform:"translateY(-14px)"}],920,360,"ease-in-out");
+    play(logo,[{opacity:0,transform:center+" scale(.76)",clipPath:"inset(0 100% 0 0)"},
+      {opacity:1,transform:center,clipPath:"inset(0)",offset:.28},
+      {opacity:1,transform:center,offset:.52},{opacity:1,transform:"translate(0,0) scale(1)"}],
+      1550,1230,"cubic-bezier(.65,0,.23,1)");
+    const hideBrand = play(brand,[{opacity:0},{opacity:0}],2780);
+    play(intro,[{opacity:1},{opacity:0}],440,2310);
+    const stage = document.getElementById("lanyardStage");
+    for(const part of stage.querySelectorAll(".strap,#badgeAnchor")) play(part,[{translate:"0 -"+stage.clientHeight+"px"},{translate:"0 0"}],690,2590,"cubic-bezier(.45,0,.7,1)");
+    play(document.querySelector(".hero-copy"),[{opacity:0,transform:"translateY(24px)"},{opacity:1,transform:"none"}],660,2510);
+    setTimeout(()=>{if(!finished){logo.remove();hideBrand.cancel();intro.hidden=true;}},2790);
+    setTimeout(()=>{if(!finished){document.dispatchEvent(new Event("lanyardDrop"));dismiss();}},3280);
+    function clear() {
+      logo.remove();
+      animations.forEach(a=>a.cancel());
+    }
+    document.addEventListener("introend",clear,{once:true});
+  }
   function dismiss() {
     if (finished) return;
     finished = true;
+    document.dispatchEvent(new Event("introend"));
+    if (opening) intro.hidden = true;
     intro.classList.add("leaving");
     setTimeout(() => intro.remove(), 350);
   }
@@ -32,13 +80,14 @@
       bar.style.transform = "scaleX(" + value / 100 + ")";
       if (value < 100) requestAnimationFrame(progress);
       else {
-        intro.querySelector("small").textContent = "Ardhan";
-        setTimeout(dismiss,160);
+        reveal();
       }
     }
     requestAnimationFrame(progress);
-    setTimeout(dismiss,3000);
-    for (const event of ["pointerdown","keydown","wheel"]) {
+    setTimeout(()=>{if(!opening) dismiss()},3000);
+    setTimeout(dismiss,6500);
+    addEventListener("resize",()=>{if(opening) dismiss()});
+    for (const event of ["pointerdown","keydown","wheel","pagehide"]) {
       addEventListener(event,dismiss,{once:true,passive:true});
     }
   } else dismiss();

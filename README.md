@@ -56,3 +56,6 @@ Website statis Muhammad Rasyid Anfyardhana, Web Developer dan siswa Rekayasa Per
 ## Pembuka dan partikel
 
 js/intro.js dan css/intro.css mengatur animasi awal, titik cahaya dan meteor. Progres mengikuti tiga tahap (font, kartu, dokumen), bukan ukuran transfer. Klik, gulir atau tekan Escape untuk melewati pembuka. Pause Motion dan reduced motion menonaktifkan efek. Skor Lighthouse pada laporan lama belum diukur ulang setelah perubahan ini.
+
+## Opening Ardhan
+Setelah loading, logo SVG Ardhan bergerak ke navbar dan kartu turun dengan ayunan. Klik, gulir atau tekan Escape untuk melewati. Tautan langsung ke bagian tertentu, Pause Motion dan reduced motion melewati pembuka.
