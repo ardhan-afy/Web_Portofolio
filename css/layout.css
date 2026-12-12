@@ -208,20 +208,26 @@ h1 span,
   gap: 16px;
 }
 .activity-logo {
-  background: white;
-  border-radius: 20%;
   aspect-ratio: 1;
-  overflow: hidden;
   display: grid;
   place-items: center;
 }
 .activity-logo img {
-  width: 78%;
+  width: 90%;
+}
+.acoustic {
+  overflow: hidden;
+  grid-template-columns: 100%;
+  grid-template-rows: 100%;
 }
 .acoustic img {
-  width: 140%;
+  width: 158%;
   max-width: none;
-  transform: translate(-4%, -14%);
+  transform: translateX(-4%);
+  filter: url("#acoustic-ink") invert(1);
+}
+[data-theme="light"] .acoustic img {
+  filter: url("#acoustic-ink");
 }
 .timeline-content > p {
   grid-column: 1 / -1;
